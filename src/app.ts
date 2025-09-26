@@ -3,7 +3,7 @@ h.style.color = "rgb(200,30,60)"
 
 export class NumberHandler{
     private _x: number;
-    private _y: number;
+    protected _y: number;
     
     constructor(a: number, b:number){
         this._x = a;
